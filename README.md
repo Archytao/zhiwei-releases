@@ -4,10 +4,10 @@
 
 ## 当前版本
 
-当前版本：`1.1.10`
+当前版本：`1.1.11`
 
-- [下载通用安装包](https://github.com/Archytao/zhiwei-releases/releases/download/v1.1.10/zhiwei-requirement-assistant-1.1.10.zip)
-- [查看 SHA-256](https://github.com/Archytao/zhiwei-releases/releases/download/v1.1.10/zhiwei-requirement-assistant-1.1.10.zip.sha256)
+- [下载通用安装包](https://github.com/Archytao/zhiwei-releases/releases/download/v1.1.11/zhiwei-requirement-assistant-1.1.11.zip)
+- [查看 SHA-256](https://github.com/Archytao/zhiwei-releases/releases/download/v1.1.11/zhiwei-requirement-assistant-1.1.11.zip.sha256)
 
 自动安装：
 
@@ -19,7 +19,7 @@ curl --proto '=https' --tlsv1.2 -fsSL 'https://raw.githubusercontent.com/Archyta
 
 组件修订：`2026.11.05`。需求文档修订记录按自然日合并，同一天继续修改时更新当天记录；本地与飞书保持一致，保留最终确认的改动及真实版本、修订人。
 
-`1.1.10` 在完整需求评审闭环基础上新增企业微信聊天采集：按群聊和最近 7 天内的时间窗读取当前账号可见消息，分页拉取后在本地完成关键词、消息类型和发送者筛选，输出原始与结构化 JSON。采集只读、不外传，也不在采集阶段生成需求结论。
+`1.1.11` 将企业微信能力调整为安全的半自动文件交接：大圆在企微授权环境内刷新本地摘要，知微只读 `~/WeComAssistant/digest/`，校验权限、统计和新鲜度；数据过期时提示用户在企微发送“刷新摘要”，确认文件时间确实更新后才继续分析。知微不再调用企微 CLI、RPC 或失效 MCP。
 
 ## 下载规则
 

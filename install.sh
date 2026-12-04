@@ -12,11 +12,11 @@ for command_name in curl unzip zipinfo node ssh; do
   command -v "$command_name" >/dev/null 2>&1 || fail "缺少 $command_name"
 done
 
-DOWNLOAD_URL='https://github.com/Archytao/zhiwei-releases/releases/download/v1.1.10/zhiwei-requirement-assistant-1.1.10.zip'
-EXPECTED_NAME='zhiwei-requirement-assistant-1.1.10.zip'
-EXPECTED_SIZE='1636425'
-EXPECTED_SHA256='c6045703063a4d52225f6571c55b0024c156b00f8ea0ea2d6f9ad181b5b0e4a0'
-EXPECTED_VERSION='1.1.10'
+DOWNLOAD_URL='https://github.com/Archytao/zhiwei-releases/releases/download/v1.1.11/zhiwei-requirement-assistant-1.1.11.zip'
+EXPECTED_NAME='zhiwei-requirement-assistant-1.1.11.zip'
+EXPECTED_SIZE='1640636'
+EXPECTED_SHA256='96e0594294b07e3e4a328dcf29cc2b398afdbff78c1bdc727e5e616ea1ea59f8'
+EXPECTED_VERSION='1.1.11'
 WORK_DIR=$(mktemp -d /tmp/zhiwei-install.XXXXXX)
 ARCHIVE="$WORK_DIR/package.zip"
 EXTRACT_ROOT="$WORK_DIR/extract"
