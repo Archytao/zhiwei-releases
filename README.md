@@ -4,10 +4,10 @@
 
 ## 当前版本
 
-当前版本：`1.1.9`
+当前版本：`1.1.10`
 
-- [下载通用安装包](https://github.com/Archytao/zhiwei-releases/releases/download/v1.1.9/zhiwei-requirement-assistant-1.1.9.zip)
-- [查看 SHA-256](https://github.com/Archytao/zhiwei-releases/releases/download/v1.1.9/zhiwei-requirement-assistant-1.1.9.zip.sha256)
+- [下载通用安装包](https://github.com/Archytao/zhiwei-releases/releases/download/v1.1.10/zhiwei-requirement-assistant-1.1.10.zip)
+- [查看 SHA-256](https://github.com/Archytao/zhiwei-releases/releases/download/v1.1.10/zhiwei-requirement-assistant-1.1.10.zip.sha256)
 
 自动安装：
 
@@ -19,7 +19,7 @@ curl --proto '=https' --tlsv1.2 -fsSL 'https://raw.githubusercontent.com/Archyta
 
 组件修订：`2026.11.05`。需求文档修订记录按自然日合并，同一天继续修改时更新当天记录；本地与飞书保持一致，保留最终确认的改动及真实版本、修订人。
 
-`1.1.9` 包含完整需求评审闭环：需求澄清、PRD/飞书、创建 PA、生成可复制的评审会议标题和正文、截图生成评审通知，以及邮件发送成功后的 PA 状态流转。需求评审不会打开或操作 Outlook，也不会解析参会人。
+`1.1.10` 在完整需求评审闭环基础上新增企业微信聊天采集：按群聊和最近 7 天内的时间窗读取当前账号可见消息，分页拉取后在本地完成关键词、消息类型和发送者筛选，输出原始与结构化 JSON。采集只读、不外传，也不在采集阶段生成需求结论。
 
 ## 下载规则
 
